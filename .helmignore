@@ -1,0 +1,14 @@
+.git/
+.github/
+.gitignore
+.releaserc.json
+*.swp
+*.tmp
+*.bak
+*.orig
+*~
+.cr-release-packages/
+node_modules/
+package.json
+package-lock.json
+scripts/

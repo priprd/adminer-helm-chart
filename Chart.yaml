@@ -1,0 +1,14 @@
+apiVersion: v2
+name: adminer
+description: A Helm chart for deploying Adminer
+type: application
+version: 0.1.0
+appVersion: "5.5.1"
+home: https://www.adminer.org/
+sources:
+  - https://github.com/TimWolla/docker-adminer
+  - https://hub.docker.com/_/adminer/
+keywords:
+  - adminer
+  - database
+  - web
